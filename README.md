@@ -1,5 +1,18 @@
-## Hi there 👋
+## Hi there I;m Charity👋
 
+I explore how AI is actually being used inside enterprise teams.
+This repo tracks experiments, workflows, and lessons from the field.
+
+Current focus
+
+AI workflows for sales teams
+
+No-code automation
+
+Tool experiments (Copilot, Claude, LinkedIn.)
+
+Documenting what works and what doesn’t.
+Practical > theoretical
 <!--
 **cfreebai/cfreebai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
